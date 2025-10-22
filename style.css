@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+header {
+    background:#0d47a1;
+    color:white;
+    padding: 15px;
+    text-align: center;
+}
+nav {
+    background: #1565c0;
+    padding: 10px;
+    text-align: center;
+}
+nav a{
+    color:  white;
+    padding:10px;
+    text-decoration: none;
+    margin:  0 10px;
+}
+nav a:hover {
+    color:yellow;
+}
+
+/*hero section */
+.hero {
+    height: 70vh;
+    background:url('foto 1 .jpeg') no-repeat center/cover;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+    padding:0;
+}
+.hero h1 { 
+    font-size: 40px;
+    margin: 0;
+    color:white;
+}
+.hero p {
+    font-size: 20px;
+    color:white;
+}
+.hero button {
+    margin-top:15px;
+    padding: 10px 20px;
+    border: none;
+    background:yellow;
+    color:#0d47a1;
+    font-weight:bold;
+    cursor: pointer;
+    border-radius:5px;
+}
+.hero button:hover {
+    background: orange;
+    color: white;
+}
+/*konten */
+main {
+    padding: 20px;
+    text-align: center;
+}
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+
+/* Hero Section */ 
+.tentang 
+{ display: flex;
+align-items: center; 
+justify-content: center;
+margin: auto; 
+background: white; 
+border-radius: 10px; 
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+overflow: hidden;max-width: 900p;
+}
+.gambar {
+ flex: 1;
+}
+.gambar img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.teks {
+  flex: 1; 
+  padding: 30px;
+}
+.teks h2 { 
+    margin-top: 0; 
+    font-size: 28px;
+    color: #333; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+.teks p {
+    font-size: 16px;
+    color: #555;
+    Line-height: 1.6;
+}
+/* Konten*/
+main { 
+  flex: 1; /* biar ngisi ruang kosong */ 
+  padding: 20px;
+  text-align: center;
+}
+footer { 
+ background: #0d47a1; 
+ color: white; 
+ text-align: center; 
+ padding: 10px; 
+ margin-top: 20px;
+}
+/* Responsive HP */ 
+@media (max-width: 768px) {
+    .tentang {
+     flex-direction: column;
+     }
+     .gambar img {
+         border-bottom: 1px solid #eee;
+     }
+}
